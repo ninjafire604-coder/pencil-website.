@@ -2,6 +2,7 @@ import { useEffect, useState } from "react";
 import { cn } from "@/utils/cn";
 import { Container, Button } from "./ui";
 import { Logo } from "./Logo";
+import { ThemeToggle } from "./ThemeToggle";
 import { MenuIcon, CloseIcon, ArrowRightIcon } from "./icons";
 
 const links = [
@@ -104,6 +105,7 @@ export function Navbar() {
         </nav>
 
         <div className="hidden items-center gap-2 md:flex">
+          <ThemeToggle />
           <Button href="#pricing" variant="ghost">
             Sign in
           </Button>
@@ -113,6 +115,8 @@ export function Navbar() {
           </Button>
         </div>
 
+        <div className="flex items-center gap-2 md:hidden">
+        <ThemeToggle />
         <button
           onClick={() => setOpen((v) => !v)}
           className="inline-flex h-10 w-10 items-center justify-center rounded-xl border border-white/10 bg-white/5 text-white transition-colors hover:bg-white/10 md:hidden"
@@ -122,6 +126,7 @@ export function Navbar() {
         >
           {open ? <CloseIcon className="h-5 w-5" /> : <MenuIcon className="h-5 w-5" />}
         </button>
+        </div>
       </Container>
 
       {/* Mobile menu */}
