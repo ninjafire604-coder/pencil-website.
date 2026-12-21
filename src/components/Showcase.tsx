@@ -76,7 +76,7 @@ function AppIcon({
         boxShadow: `0 14px 40px ${to}55`,
       }}
     >
-      {glyphs[glyph].render(cn("text-white", iconSize))}
+      {glyphs[glyph].render(cn("text-snow", iconSize))}
     </div>
   );
 }
@@ -434,7 +434,7 @@ export function Showcase() {
                 className={cn(
                   "inline-flex items-center gap-2 rounded-full px-4 py-2.5 text-sm font-semibold transition-all duration-300 sm:px-5",
                   active === tab.id
-                    ? "bg-brand text-white shadow-lg shadow-rose-500/25"
+                    ? "bg-brand text-snow shadow-lg shadow-rose-500/25"
                     : "text-zinc-400 hover:bg-white/5 hover:text-white",
                 )}
               >

@@ -86,7 +86,7 @@ type ButtonSize = "md" | "lg";
 
 const variants: Record<ButtonVariant, string> = {
   primary:
-    "bg-brand text-white shadow-lg shadow-rose-500/25 hover:shadow-xl hover:shadow-rose-500/40 hover:brightness-[1.08]",
+    "bg-brand text-snow shadow-lg shadow-rose-500/25 hover:shadow-xl hover:shadow-rose-500/40 hover:brightness-[1.08]",
   secondary:
     "border border-white/10 bg-white/5 text-white backdrop-blur hover:border-white/20 hover:bg-white/10",
   ghost: "text-zinc-300 hover:text-white hover:bg-white/5",
@@ -129,7 +129,7 @@ export function Button({
     <>
       {variant === "primary" && (
         <span aria-hidden className="pointer-events-none absolute inset-0">
-          <span className="absolute -inset-y-3 -left-1/4 w-1/5 rotate-12 bg-white/30 blur-md transition-all duration-[900ms] ease-out group-hover:left-[120%]" />
+          <span className="absolute -inset-y-3 -left-1/4 w-1/5 rotate-12 bg-snow/30 blur-md transition-all duration-[900ms] ease-out group-hover:left-[120%]" />
         </span>
       )}
       <span className="relative inline-flex items-center gap-2 whitespace-nowrap">

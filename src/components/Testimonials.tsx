@@ -94,7 +94,7 @@ export function Testimonials() {
                 </blockquote>
                 <figcaption className="mt-6 flex items-center gap-3 border-t border-white/[0.06] pt-5">
                   <span
-                    className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full text-sm font-bold text-white"
+                    className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full text-sm font-bold text-snow"
                     style={{ backgroundImage: `linear-gradient(135deg, ${t.from}, ${t.to})` }}
                   >
                     {initials(t.name)}

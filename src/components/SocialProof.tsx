@@ -39,7 +39,7 @@ function Marquee() {
             className="flex shrink-0 items-center gap-2.5 opacity-60 transition-opacity duration-300 hover:opacity-100"
           >
             <span
-              className="flex h-8 w-8 items-center justify-center rounded-lg text-sm font-bold text-white"
+              className="flex h-8 w-8 items-center justify-center rounded-lg text-sm font-bold text-snow"
               style={{ backgroundImage: `linear-gradient(135deg, ${l.from}, ${l.to})` }}
             >
               {l.name[0]}

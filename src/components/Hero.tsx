@@ -84,7 +84,7 @@ function HeroNewTab() {
             className="group flex flex-col items-center gap-2 rounded-2xl p-2 transition-transform duration-300 hover:-translate-y-1"
           >
             <span
-              className="flex h-12 w-12 items-center justify-center rounded-2xl text-sm font-bold text-white shadow-lg transition-transform duration-300 group-hover:scale-105 sm:h-14 sm:w-14"
+              className="flex h-12 w-12 items-center justify-center rounded-2xl text-sm font-bold text-snow shadow-lg transition-transform duration-300 group-hover:scale-105 sm:h-14 sm:w-14"
               style={{
                 backgroundImage: `linear-gradient(135deg, ${t.from}, ${t.to})`,
                 boxShadow: `0 8px 22px ${t.to}55`,

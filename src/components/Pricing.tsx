@@ -107,7 +107,7 @@ export function Pricing() {
               <span
                 className={cn(
                   "rounded-full px-2 py-0.5 text-[0.65rem] font-bold transition-colors",
-                  yearly ? "bg-brand text-white" : "bg-brand/20 text-brand-via",
+                  yearly ? "bg-brand text-snow" : "bg-brand/20 text-brand-via",
                 )}
               >
                 Save 20%
@@ -136,7 +136,7 @@ export function Pricing() {
                         aria-hidden
                         className="pointer-events-none absolute -inset-[2px] -z-10 rounded-[1.7rem] bg-brand opacity-70 blur-lg"
                       />
-                      <span className="absolute -top-3.5 left-1/2 inline-flex -translate-x-1/2 items-center gap-1.5 rounded-full bg-brand px-3.5 py-1.5 text-xs font-bold text-white shadow-lg shadow-rose-500/30">
+                      <span className="absolute -top-3.5 left-1/2 inline-flex -translate-x-1/2 items-center gap-1.5 rounded-full bg-brand px-3.5 py-1.5 text-xs font-bold text-snow shadow-lg shadow-rose-500/30">
                         <SparklesIcon className="h-3.5 w-3.5" />
                         Most popular
                       </span>

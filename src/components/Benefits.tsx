@@ -99,7 +99,7 @@ export function Benefits() {
                       boxShadow: `0 8px 24px ${b.accent}33`,
                     }}
                   >
-                    <b.icon className="h-5 w-5 text-white" />
+                    <b.icon className="h-5 w-5 text-snow" />
                   </div>
                   <p
                     className="mt-4 text-2xl font-extrabold tracking-tight"
@@ -119,7 +119,7 @@ export function Benefits() {
             <div className="glass overflow-hidden rounded-3xl">
               <div className="flex items-center justify-between border-b border-white/10 px-6 py-5">
                 <h3 className="text-lg font-bold text-white">How Pencil compares</h3>
-                <span className="rounded-full bg-brand px-3 py-1 text-xs font-bold text-white">
+                <span className="rounded-full bg-brand px-3 py-1 text-xs font-bold text-snow">
                   Pencil wins
                 </span>
               </div>

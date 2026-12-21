@@ -54,7 +54,7 @@ function Item({ q, a, index }: { q: string; a: string; index: number }) {
               className={cn(
                 "flex h-8 w-8 shrink-0 items-center justify-center rounded-full border transition-all duration-300",
                 open
-                  ? "rotate-180 border-transparent bg-brand text-white"
+                  ? "rotate-180 border-transparent bg-brand text-snow"
                   : "border-white/10 bg-white/5 text-zinc-400",
               )}
             >

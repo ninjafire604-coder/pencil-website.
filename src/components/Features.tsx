@@ -113,7 +113,7 @@ function FeatureCard({ f, i }: { f: Feature; i: number }) {
             boxShadow: `0 10px 30px ${f.accent}40`,
           }}
         >
-          <f.icon className="h-6 w-6 text-white" />
+          <f.icon className="h-6 w-6 text-snow" />
         </div>
         <h3 className="relative mt-5 text-xl font-bold tracking-tight text-white">
           {f.title}
